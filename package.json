@@ -1,0 +1,15 @@
+{
+  "name": "zentrisk",
+  "version": "2.7.0",
+  "description": "Enterprise web console for Fortify SSC, ScanCentral SAST/DAST and Fortify Aviator, driven by fcli.",
+  "main": "server.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check lib/fcli.js && node --check lib/jobs.js && node --check lib/auth.js && node --check lib/routes.js && node --check lib/reports.js && node --check lib/webinspect.js && node --check lib/tools.js && node --check lib/secrets.js && node --check lib/zip.js && node --check lib/scm.js && node --check lib/sast.js && node --check lib/scsast.js"
+  }
+}

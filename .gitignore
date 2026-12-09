@@ -1,0 +1,8 @@
+node_modules/
+data/
+*.log
+.claude/
+.env
+.env.*
+*.fpr
+*.scan
